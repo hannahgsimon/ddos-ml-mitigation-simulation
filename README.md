@@ -27,7 +27,7 @@ The project compares a Random Forest classifier against Logistic Regression and 
 - pandas
 - scikit-learn
 - Matplotlib
-- Seaborn
+- seaborn
 - argparse
 
 ## ⚙️ Simulation Methodology
